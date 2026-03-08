@@ -1,0 +1,39 @@
+{
+  "name": "@wearezeno/core",
+  "version": "0.1.0",
+  "description": "ZenoAI Core - Open source platform for AI Agent tools",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest",
+    "lint": "eslint src/",
+    "clean": "rm -rf dist/"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "tools",
+    "automation",
+    "openclaw"
+  ],
+  "author": "ZenoAI Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wearezeno/zenoai-core.git"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.0",
+    "eslint": "^9.15.0",
+    "@typescript-eslint/eslint-plugin": "^8.15.0",
+    "@typescript-eslint/parser": "^8.15.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
